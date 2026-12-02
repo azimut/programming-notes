@@ -1,0 +1,3 @@
+- Course: A Beginner's Guide to Autonomous Robots https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-35+V1
+- Course: Explore Robotics https://www.youtube.com/playlist?list=PLlL_rsmcRMZfibyLpKZB7Mcv0rA5mDJnm
+  - by boston dynamics

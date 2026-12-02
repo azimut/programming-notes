@@ -1,3 +1,26 @@
+802.11
+- video: 802.11 Protocol Chaos by Andres Blanco
+* frames
+** families
+|-------------------------+------------------+--------------------------|
+| management              | control          | data                     |
+|-------------------------+------------------+--------------------------|
+| beacon                  | rts              | data                     |
+| probe req               | cts              | null                     |
+| probe resp              | block ack req    | qos data                 |
+| association req ack req | block ac         | qos null                 |
+| association resp        | ps-poll          | data + cf-ack            |
+| reassociation req       | cf-end           | data + cf-poll           |
+| reassociation resp      | cf-end + cf-ack  | data + cf-ack + cf-poll  |
+| authentication          | control wraper   | cf-ack                   |
+| deauthentication        | ndp announcement | cf-poll                  |
+| dissasociation          | beamforming poll | cf-ack + cf-poll         |
+| ATIM                    |                  | qos data + cf-ack        |
+| action                  |                  | qos data + cf-poll       |
+| action no-ack           |                  | qos data + cf-ack + poll |
+|                         |                  | qos cf-poll              |
+|                         |                  | qos cf-ack + cf-poll     |
+|-------------------------+------------------+--------------------------|
 * Forger
 - https://tools.kali.org/wireless-attacks/packetforge-ng
 - https://tools.kali.org/wireless-attacks/wifitap

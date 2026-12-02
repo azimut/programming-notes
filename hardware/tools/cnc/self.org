@@ -54,3 +54,7 @@ divide g-code into vertical/horizontal/color lines and replace toolends
   - software https://www.dragonframe.com/
 - laser engraver?
 - foam cutting?
+
+* hardware
+
+- OSS cnc machine https://www.youtube.com/watch?v=Nwl-WHoEikU

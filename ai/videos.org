@@ -9,6 +9,19 @@
   https://www.youtube.com/watch?v=68ABAU_V8qI
 - NARDOZ MARZO - Fairness en Machine Learning + Testing en desarrollo de software
   https://www.youtube.com/watch?v=rrwrornKhjM
+
+* from Rishal Hurbans
+
+** 25 [[https://www.youtube.com/watch?v=rnFSe8ZRnfM][Al Martin and Rishal talk about Rishal's book]]
+** 25 [[https://www.youtube.com/watch?v=82dIMRoIhl8][How AI Algorithms Think and Learn]]
+** 21 [[https://www.youtube.com/watch?v=YTUU2YavagQ][Making Technology Personal]]
+** 20 [[https://www.youtube.com/watch?v=ufw3FOkz5jo][Our AI intentions]]
+** 21 [[https://www.youtube.com/watch?v=991PSYEFevw][ML 017: The Nature of the World and AI]]
+** 26 [[https://www.youtube.com/watch?v=kbglJR01jho][How AI Learns, Evolves, Predicts, and Generates]]
+** 18 [[https://www.youtube.com/watch?v=LvIPUZn2Rmk][Neural Networks: A Primer]]
+** 19 [[https://www.youtube.com/watch?v=O6wcDf3KyMg][The Nature of AI Algorithms]]
+
+
 * courses
 - Deeplearning - Udacity - https://www.youtube.com/playlist?list=PLAwxTw4SYaPn_OWPFT9ulXLuQrImzHfOV
 - deep learning https://www.youtube.com/playlist?list=PLoROMvodv4rPOWA-omMM6STXaWW4FvJT8
@@ -83,4 +96,3 @@ https://www.youtube.com/playlist?list=plfyubjixbdtrl3fmb3gowhri8ieu6fhfm
     - face detection
 - book: "data source handbook"
 - nyt has <meta> tags with information about the article.
-

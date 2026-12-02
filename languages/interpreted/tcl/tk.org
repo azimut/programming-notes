@@ -172,50 +172,38 @@ tip: try to use ttk widgets (new) instead of the tk ones (old)
 #+end_src
 
 ** class overview
-
-#+TITLE: classes and methods on "tkinter"
-#+begin_src
-Tk()
-  .title(S) .resizable(B,B) .geometry(S)
-  .config(KV) .iconbitmap(S)
-  .mainloop()
-
-Frame()
-  .config(KV)
-  .pack()
-
-Label() Button() Entry()
-  .grid(column,row,padx,pady,columnspan,rowspan)
-  .place(x,y)
-  .pack(side,padx,pady)
-  .get()
-
-IntVar()
-StringVar()
-  .set(S)
-  .get()
-
-Canvas(bg,width,height)
-  .pack()
-  .create_rectangle((x1,y1,x2,y2),fill,width)
-  .create_line((x1,y1,x2,y2),fill)
-  .create_oval
-  .create_arc((),start,extent,outline,fill)
-  .create_polygon(xs)
-  .create_text((x,y),text)
-#+end_src
-
-** class parameters
-|----------+--------------+-----------------|
-| Button() | text         |                 |
-|          | textvariable |                 |
-|          | width        |                 |
-|          | padx         |                 |
-|          | pady         |                 |
-|          | command      | lambda: foo()   |
-|          | font         | ("Arial", 20)   |
-|          |              | "Arial 20 bold" |
-|----------+--------------+-----------------|
+|-------------+------------+------------------------------------------------|
+|         <r> |            |                                                |
+|    tkinter. | attributes | methods                                        |
+|-------------+------------+------------------------------------------------|
+|        Tk() |            | .title(S)                                      |
+|             |            | .resizable(B,B)                                |
+|             |            | .geometry(S)                                   |
+|             |            | .config(KV)                                    |
+|             |            | .iconbitmap(S)                                 |
+|             |            | .mainloop()                                    |
+|-------------+------------+------------------------------------------------|
+|    Frame(R) |            | .config(KV)                                    |
+|             |            | .pack()                                        |
+|-------------+------------+------------------------------------------------|
+|   Button(R) | text       | .grid(column,row,padx,pady,columnspan,rowspan) |
+|    Label(R) | textvar    | .place(x,y)                                    |
+|    Entry(R) | font       | .pack(side,padx,pady)                          |
+|             | command    |                                                |
+|             | width      |                                                |
+|             | padx       |                                                |
+|             | pady       |                                                |
+|-------------+------------+------------------------------------------------|
+|    IntVar() |            | .set(S)                                        |
+| StringVar() |            | .get()                                         |
+|-------------+------------+------------------------------------------------|
+|   Canvas(R) | bg         | .create_rectangle((x1,y1,x2,y2),fill,width)    |
+|             | width      | .create_line((x1,y1,x2,y2),fill)               |
+|             | height     | .create_oval                                   |
+|             |            | .create_arc((),start,extent,outline,fill)      |
+|             |            | .create_polygon(xs)                            |
+|             |            | .create_text((x,y),text)                       |
+|-------------+------------+------------------------------------------------|
 ** example
 
 #+begin_src python

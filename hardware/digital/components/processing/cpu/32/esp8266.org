@@ -26,10 +26,10 @@
 - 5 more gpio pins not connected
 
 #+DESCRIPTION: CH_PD == EN
-#+CAPTION: pinout, from above-bottom
+#+CAPTION: pinout, from below, pins on top
 #+begin_src
-GND GPIO2 GPIO0 RXD
-TXD CH_PD RESET Vcc
+  GND  GPIO2  GPIO0  RXD
+  TXD  CH_PD  RESET  Vcc
 #+end_src
 
 * Firmware

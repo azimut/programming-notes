@@ -42,7 +42,7 @@
   - https://e3d-online.com/pages/e3d-classics-support-v6-hotend
   - http://web.archive.org/web/20180909123050/https://e3d-online.dozuki.com/Guide/V6+Assembly/6
 - 2014 feb extruder https://www.thingiverse.com/thing:257811
-- 2015 mar extruder https://www.thingiverse.com/thing:725082/remixes
+- 2015 mar extruder https://www.thingiverse.com/thing:725082
 - fan cover https://www.thingiverse.com/thing:210215
 
 *** 1.0

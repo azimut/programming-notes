@@ -1,0 +1,18 @@
+* gasia
+
+#+CAPTION: dmesg
+#+begin_src
+usb 1-2: new full-speed USB device number 26 using xhci_hcd
+usb 1-2: New USB device found, idVendor=054c, idProduct=0268, bcdDevice= 1.00
+usb 1-2: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+usb 1-2: Product: PS(R) Gamepad
+usb 1-2: Manufacturer: Gasia Co.,Ltd
+input: Gasia Co.,Ltd PS(R) Gamepad Motion Sensors as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.0/0003:054C:0268.0016/input/input59
+input: Gasia Co.,Ltd PS(R) Gamepad as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.0/0003:054C:0268.0016/input/input58
+sony 0003:054C:0268.0016: input,hiddev1,hidraw4: USB HID v81.11 Joystick [Gasia Co.,Ltd PS(R) Gamepad] on usb-0000:00:14.0-2/input0
+#+end_src
+
+#+CAPTION: lsusb
+#+begin_src
+Bus 001 Device 026: ID 054c:0268 Sony Corp. Batoh Device / PlayStation 3 Controller
+#+end_src

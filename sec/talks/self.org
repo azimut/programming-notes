@@ -1,0 +1,37 @@
+* 26 | Keynote: Offense and Defense in an Era of Systemic Asymmetry I Aaron Portnoy
+
+https://www.youtube.com/watch?v=8jvSbaZ4ULw
+
+- differences between
+  - heuristics (static, predetermined) and
+  - cognition (with reasoning capabilities)
+
+- attackers have the advantage NOW
+- firefox vulns since mythos exp(x)
+- "compute is always going to beat humans"
+- ASSUME BREACH
+- previously full attack automation ran into a wall of exfiltration being always different (different networks)
+  - could automate execution
+  - but _you couldn't automate judgment_
+
+- old kill chain
+  - recon
+  - weaponize
+  - deliver
+  - exploit
+  - install
+  - C2
+  - act
+
+- new kill chain/cycle
+  - act
+  - sense
+  - reason
+  - develop
+
+- assymetry
+  - oppornutistic attacks are now more possible
+    - reason always ready
+  - soc tooling is not build for the kind of observability that LLMS have
+    - not even their operators know the real reasoning, only their effects
+    - harder to co-relate

@@ -1,0 +1,36 @@
+- by Sega
+- aka "Sega Genesis"
+- CPU: Motorola 68000 7.6Mhz
+- Audio: Zilog Z80
+
+* controller
+
+- DB9
+- https://github.com/jonthysell/SegaController/wiki/How-To-Read-Sega-Controllers
+- https://www.msarnoff.org/gen2usb/
+- https://web.archive.org/web/20110823111922/http://www.cs.cmu.edu/~chuck/infopg/segasix.txt
+
+|-----+-----+-----+---|
+|     | D9M | D9F |   |
+| D0  |   1 |   5 |   |
+| D1  |   2 |   4 |   |
+| D2  |   3 |   3 |   |
+| D3  |   4 |   2 |   |
+| D4  |   6 |   9 |   |
+| D5  |   9 |   6 |   |
+| SEL |   7 |   8 |   |
+| GND |   8 |   7 |   |
+| VCC |   5 |   1 |   |
+|-----+-----+-----+---|
+
+#+CAPTION: DB9 male console
+#+begin_src
+  D0   D1   D2   D3   VCC
+    D4   SEL   GND  D5
+#+end_src
+
+#+CAPTION: DB9 female joystick
+#+begin_src
+  VCC   D3   D2   D1   D0
+    D5   GND   SEL  D4
+#+end_src

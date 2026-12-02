@@ -3,8 +3,11 @@
 - project https://github.com/bdring/midTbot_esp32
 
 - types
- - l-type
- - h-type
+  - l-type
+  - h-type
+  - polar
+  - polargraph
+  - scara
 
 * software
 
@@ -19,6 +22,11 @@
 - idraw by UUNA TEK
 - grooves + wheels
 
+** delta
+
+- https://www.youtube.com/watch?v=IRmwhncLU2s
+- 
+
 ** NEMA stepper motor
 
 - ? https://bylr.info/articles/2022/12/22/automatic-plotloop-machine/
@@ -27,6 +35,61 @@
   - 3d printed parts
   - 3x big stepper motors
 
+** wall / polargraph / kritzler
+
+- belts for holding the gondola
+- linear actuator instead of servo
+- add randomness for uniqueness
+- squiggly lines for shading
+
+- UI https://github.com/euphy/polargraphcontroller
+- https://en.wikipedia.org/wiki/Polar_plotter
+  - 2 center bipolar coordinates
+  - https://en.wikipedia.org/wiki/Two-center_bipolar_coordinates
+
+- https://www.youtube.com/watch?v=wI8Bf8yubeA
+  - on a whiteboard
+  - uses softmaterial to avoid vibrations
+- https://hackaday.com/2026/11/17/a-pen-plotter-to-draw-you-up-on-the-wall/
+- https://www.instructables.com/VERTICAL-X-Y-PLOTTER-DRAWING-ROBOT-ARDUINO-PLOTTER/
+- https://www.instructables.com/Polargraph-Plotter/
+
+** polar
+
+https://www.youtube.com/playlist?list=PLaWpnhHUD_PQkUdWNn2AnPV1HFKj-vorR
+
+- firmare: https://github.com/bdring/Grbl_Esp32 https://github.com/bdring/Grbl_Esp32/blob/master/Grbl_Esp32/Machines/polar_coaster.h
+- idea, paper cut (?
+- space below spin
+- no storage, no lcd, only usb connection
+- how center it
+- how fix paper
+- how eject paper
+
+- polar bear https://www.youtube.com/watch?v=FYIBTIHOMxI
+  - has z axis
+  - stl code https://github.com/kadirilkimen/Polar-Bear-Cnc-Machine
+
+- https://www.thingiverse.com/thing:6829916
+  - 28BYJ - BLDC motor (?
+  - diagonal pen holder
+  - spin on plastic gears
+
+- 17
+  - 2 belts
+  - https://www.thingiverse.com/thing:2600555
+  - https://www.youtube.com/watch?v=7_aS0PbP8HY
+  - https://www.buildlog.net/blog/2017/08/a-polar-pre-processor-for-the-pen-bot-written-in-python/
+
+- https://github.com/bdring/Polar-Coaster
+- https://www.thingiverse.com/thing:2600555 (belts on X and spin)
+- https://www.thingiverse.com/thing:4563260
+  - spin on plastic gears
+  - belt on x-axis
+
+** l-type
+- corexy https://www.instructables.com/CNC-Plotter-1/
+  - 3m belt
 * books
 
 - "tracing the line"
@@ -39,7 +102,6 @@
 - circuits
   - 6502, z80
 
-* projects
+* ideas
 
-- l-type - corexy https://www.instructables.com/CNC-Plotter-1/
-  - 3m belt
+- to draw a photography
