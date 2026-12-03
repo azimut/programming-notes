@@ -1,0 +1,42 @@
+* 23 freecodecamp [[https://www.youtube.com/watch?v=0tM-l_ZsxjU][Python Tkinter GUI Design Using ttkbootstrap]]
+* 23 clearcode [[https://www.youtube.com/watch?v=mop6g-c5HEY][The ultimate introduction to modern GUIs in Python]]
+* 22 pythonsimplified [[https://www.youtube.com/watch?v=5qOnzF7RsNA][Create GUI App with Tkinter and SQLite]]
+* 21 pythonsimplified Create GUI App with Tkinter
+
+1) https://www.youtube.com/watch?v=itRLRfuL_PQ
+   #+begin_src python
+     import tkinter as tk
+     import PyPDF2
+     from PIL import Image, ImageTk
+     from tkinter.filedialog import askopenfile
+     def open_file:
+         browse_text.set("loading...")
+         file = askopenfile(parent=root,mode="rb",title="Choose a file",filetype=[("PDF file","*.pdf")])
+         if file:
+             read_pdf = PyPDF2.PdfFileReader(file)
+             page = read_pdf.getPage(0)
+             page_content = page.extractText()
+             text_box = Text(root, height=10,width=50,padx=15,pady=15)
+             text_box.insert(1.0, page_content)
+             text_box.tag_configure("center", justify="center")
+             text_box.tag_add("center", 1.0, "end")
+             text_box.grid(column=1,row=3)
+             browse_text.set("Browse")
+     canvas = tk.canvas(root, with=600, height=300)j
+     canvas.grid(columnspan=3,rowspan=3)
+     logo = Image.open('logo.png')
+     logo = ImageTk.PhotoImage(logo)
+     logo_label = tk.Label(image=logo)
+     logo_label.image = logo # ?
+     logo_label.grid(column=1,row=0)
+     instructions = tk.Label(root,text="Select a pdf",font="Raleway")
+     instructions.grid(columnspan=3,column=0,row=1)
+     browse_text = tk.StringVar()
+     browse_text.set("Browse")
+     browse_btn = tk.Button(root,textvariable=browse_text,font="Raleway",bg="#20bebe",fg="white",height=2,width=15)
+     browse_btn.grid(column=1,row=2)
+   #+end_src
+
+2) https://www.youtube.com/watch?v=y8PR4lTAh5E
+* 20 brocode [[https://www.youtube.com/watch?v=TuLxsvK4svQ][Python Tkinter Full Course for free 🐍]]
+* 19 freecodecamp [[https://www.youtube.com/watch?v=YXPyB4XeYLA][Create GUI in Python Tutorial]]
